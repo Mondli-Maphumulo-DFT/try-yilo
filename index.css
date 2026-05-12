@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background: #F5F1E8;
+    color: #0F1420;
+  }
+
+  ::selection {
+    background: #0F1420;
+    color: #F5F1E8;
+  }
+}
